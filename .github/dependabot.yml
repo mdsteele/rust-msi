@@ -11,7 +11,7 @@ updates:
     allow:
       - dependency-type: all
     schedule:
-      interval: daily
+      interval: monthly
     reviewers: [mdsteele]
 
   # Maintain dependencies for Cargo
@@ -20,7 +20,7 @@ updates:
     allow:
       - dependency-type: all
     schedule:
-      interval: daily
+      interval: monthly
     reviewers: [mdsteele]
 
   # Maintain dependencies for GitHub Actions
@@ -29,5 +29,5 @@ updates:
     # default location of `.github/workflows`
     directory: /
     schedule:
-      interval: daily
+      interval: monthly
     reviewers: [mdsteele]
